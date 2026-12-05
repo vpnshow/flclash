@@ -6,14 +6,17 @@
 
 **FlClash** 是一款基于 Clash 核心的多功能图形用户界面 (GUI) 工具，专为那些需要简单、直观地管理网络代理的用户设计。它通过丰富的功能和友好的界面，简化了代理配置和管理过程，为用户提供了一个高效且稳定的解决方案。
 
-| 核对项 | 说明 |
-| --- | --- |
-| 平台 | Windows、macOS、Linux、Android |
-| 版本范围 | 截图为既有界面示例；本次未逐版本安装实测，菜单以当前发行版为准 |
-| 导入格式 | Clash/Mihomo YAML 配置或对应订阅链接 |
-| 权限 | 桌面 TUN 按提示授予服务/管理员权限；Android 允许 VPN 连接 |
+<a name="flclash-get-subscription-url"></a>
 
-先导入并启用配置、选择节点，再开启所需接管方式。平台与功能依据 [FlClash 官方说明](https://github.com/concord-net/FlClash/blob/main/README_zh_CN.md)。
+## 获取订阅地址
+
+登录机场用户中心，复制 **Clash/Mihomo 格式的订阅地址**，在 FlClash 中[从 URL 导入](#flclash-manual-subscription-import)。如果服务商提供[一键导入](#flclash-one-click-import)，安装客户端后也可直接使用。
+
+复制地址前可关闭浏览器自动翻译，避免链接被改写。
+
+✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+
+按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
 
 <a name="flclash-download"></a>
 
@@ -23,20 +26,18 @@
 
 基于 ClashMeta(Mihomo) 核心的网络代理工具，它的界面基于 Material You 设计，简单易用，开源且无广告。
 
+| 核对项 | 说明 |
+| --- | --- |
+| 平台 | Windows、macOS、Linux、Android |
+| 版本范围 | 截图为既有界面示例；本次未逐版本安装实测，菜单以当前发行版为准 |
+| 导入格式 | Clash/Mihomo YAML 配置或对应订阅链接 |
+| 权限 | 桌面 TUN 按提示授予服务/管理员权限；Android 允许 VPN 连接 |
+
+先导入并启用配置、选择节点，再开启所需接管方式。平台与功能依据 [FlClash 官方说明](https://github.com/concord-net/FlClash/blob/main/README_zh_CN.md)。
+
 <a name="flclash-subscription-setup"></a>
 
 ## FlClash 添加订阅教程
-
-<a name="flclash-get-subscription-url"></a>
-
-### 获取订阅地址
-
-✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
-
-按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
-
-登录机场官网后台，复制 **订阅链接**。\
-⚠️ 建议**关闭浏览器自动翻译功能**，避免订阅链接被错误处理。
 
 <a name="flclash-one-click-import"></a>
 
